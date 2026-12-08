@@ -25,11 +25,6 @@ gradlePlugin {
             description = "Zero-dependency Gradle build-config lint plugin that validates multi-chain cryptocurrency wallet addresses, Bech32/Bech32m checksums, and memo/destination-tag policies in project configs (powered by AllSwap address validation rules)."
             tags.set(listOf("crypto", "blockchain", "validation", "lint", "web3", "allswap"))
             implementationClass = "io.github.u1138014573.lint.CryptoAddressLintPlugin"
-            compatibility {
-                features {
-                    configurationCache.set(true)
-                }
-            }
         }
     }
 }
